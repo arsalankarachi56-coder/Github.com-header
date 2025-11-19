@@ -1,0 +1,252 @@
+body{
+    margin: 0px;
+    font-family:  Helvetica, sans-serif
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px ;
+    background-color: #F6F8FA;
+}
+
+.logo{
+    display: flex;
+    gap: 20px;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logo a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.747);
+}
+
+.first-svg{
+    border: 1px solid rgba(0, 0, 0, 0.068);
+    padding: 5px;
+    border-radius: 5px;
+    
+}
+
+.first-svg:hover{
+    background-color: rgba(0, 0, 0, 0.068);
+}
+
+.second-svg:hover{
+    background-color: rgba(0, 0, 0, 0.068);
+    border-radius: 50%;
+    padding: 0px;
+}
+
+.third-span{
+    padding: 5px;
+}
+
+.container{
+    display: flex;
+    gap: 10px;
+}
+
+.third-span:hover{
+    background-color: rgba(0, 0, 0, 0.068);
+    border-radius: 5px;
+    
+}
+
+.Search-bar{
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.116);
+    width: 220px;
+    border-radius: 5px;
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.473);
+    margin-bottom: 4px;
+}
+
+.Search-bar a{
+    text-decoration: none;
+    color: black;
+}
+
+.slash{
+    border: 1px solid rgba(0, 0, 0, 0.100);
+    padding: 0px 6px;
+    border-radius: 3px;
+}
+
+.chat-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+
+    
+    
+}
+
+.chat-bar1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.068);
+    width: 25px;
+    height: 25px;
+    border-right: none;
+    border-radius: 5px 0px 0px 05px ;
+    margin-bottom: 5px;
+}
+
+.chat-bar1:hover{
+    background-color: rgba(0, 0, 0, 0.100) ;
+}
+
+.chat-bar3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     border: 1px solid rgba(0, 0, 0, 0.068);
+    width: 30px;
+    height: 25px;
+    margin-bottom: 5px;
+    border-radius: 0px 5px 5px 0px;
+}
+
+.chat-bar3:hover{
+    background-color: rgba(0, 0, 0, 0.100) ;
+}
+
+
+
+.slashs{
+    color: rgba(0, 0, 0, 0.247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: default;
+
+}
+
+.chat-bar2{
+    display: flex;
+    gap: 0px 5px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.068);
+    border-radius: 5px;
+    width: 40px;
+    height: 25px;
+}
+
+.chat-bar2:hover{
+    background-color: rgba(0, 0, 0, 0.100) ;
+}
+
+.issues-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.100);
+    width: 25px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.issues-bar:hover{
+    background-color: rgba(0, 0, 0, 0.100);
+}
+
+.request-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.100);
+    width: 25px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.request-bar:hover{
+    background-color: rgba(0, 0, 0, 0.100);
+}
+
+.notification-bar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 0, 0, 0.100);
+    width: 25px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.notification-bar:hover{
+    background-color: rgba(0, 0, 0, 0.100);
+}
+
+.img-bar img{
+    
+    border-radius: 50%;
+}
+
+@media screen and (max-width:1010px){
+
+    .Search-bar{
+        display: none;
+    }
+    
+
+    
+}
+
+
+
+@media screen and (max-width: 506px) {
+    .request-bar {
+        display: none;
+    }
+}
+
+
+@media screen and (max-width: 506px) {
+    .chat-bar2 {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 506px) {
+    .slashs {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 506px) {
+    .chat-bar {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .logo{
+        display: flex;
+        gap: 5px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
